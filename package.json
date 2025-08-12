@@ -1,15 +1,11 @@
 {
-  "name": "nexgen-final-now",
+  "name": "demo-page-final",
   "version": "1.0.0",
-  "private": true,
+  "main": "server/server.js",
   "scripts": {
-    "start": "node server/index.js",
-    "build": "cd client && npm run build"
+    "start": "node server/server.js"
   },
   "dependencies": {
-    "express": "^4.18.2",
-    "cors": "^2.8.5",
-    "body-parser": "^1.20.2",
-    "node-fetch": "^2.6.7"
+    "express": "^4.18.2"
   }
 }
